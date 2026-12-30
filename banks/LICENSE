@@ -1,0 +1,14 @@
+Academic Research License for Trained Codebooks
+
+Copyright (c) 2026 Adversarial Codebook authors
+
+This license applies to the five trained codebooks distributed in this
+directory as yolov3.npz, yolov5.npz, yolov8.npz, faster_rcnn.npz and
+detr.npz. The MIT license for the source code does not cover these files.
+
+You may download, copy, use and modify these codebooks solely for
+noncommercial academic research, including replication and evaluation.
+Commercial use is not permitted. No other rights are granted under this
+license. For any other use, obtain prior permission from the authors.
+
+The codebooks are provided as is, without warranty of any kind.

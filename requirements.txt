@@ -1,0 +1,8 @@
+# Base environment for VAR generation.
+# For CUDA, install the corresponding PyTorch wheels first.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==11.3.0
+torch==2.7.1
+torchvision==0.22.1
+huggingface-hub==0.34.4
